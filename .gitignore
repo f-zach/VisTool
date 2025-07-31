@@ -1,1 +1,8 @@
+# Data files
 data
+
+# Plots
+plots
+
+# pychace
+__pycache__/
